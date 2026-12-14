@@ -15,3 +15,6 @@ dist
 npm-debug.log*
 .DS_Store
 Thumbs.db
+
+# Seed Credentials Migration (Excluded per user request)
+supabase/migrations/018_create_test_admin_account.sql
